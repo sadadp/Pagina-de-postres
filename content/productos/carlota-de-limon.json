@@ -1,0 +1,11 @@
+{
+  "nombre": "Carlota de limón",
+  "descripcion": "Vaso de 9 oz",
+  "precio": 45,
+  "categoria": "vaso",
+  "sabor": "limon",
+  "foto": "",
+  "anticipacion": 1,
+  "agotado": false,
+  "orden": 10
+}

@@ -1,29 +1,14 @@
 {
   "categorias": [
     {
-      "id": "calientes",
-      "nombre": "Calientes",
-      "nota": "Salen del horno el día de tu entrega."
-    },
-    {
-      "id": "pan",
-      "nombre": "Pan",
-      "nota": ""
-    },
-    {
-      "id": "donas-galletas",
-      "nombre": "Donas y galletas",
-      "nota": ""
+      "id": "vaso",
+      "nombre": "Postres en vaso",
+      "nota": "Se preparan un día antes y se entregan fríos."
     },
     {
       "id": "pasteles",
-      "nombre": "Pasteles y pays",
+      "nombre": "Pays fríos",
       "nota": "Pídelos con 2 días de anticipación."
-    },
-    {
-      "id": "vaso",
-      "nombre": "Postres en vaso",
-      "nota": ""
     }
   ]
 }
