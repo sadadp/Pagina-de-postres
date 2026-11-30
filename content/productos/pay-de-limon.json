@@ -1,5 +1,5 @@
 {
-  "nombre": "Pay de limón",
+  "nombre": "Pay de limón frío",
   "descripcion": "Entero, 8 personas",
   "precio": 290,
   "categoria": "pasteles",
@@ -7,5 +7,5 @@
   "foto": "",
   "anticipacion": 2,
   "agotado": false,
-  "orden": 120
+  "orden": 10
 }

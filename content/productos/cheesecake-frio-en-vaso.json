@@ -1,0 +1,11 @@
+{
+  "nombre": "Cheesecake frío de zarzamora",
+  "descripcion": "Vaso de 9 oz",
+  "precio": 55,
+  "categoria": "vaso",
+  "sabor": "zarzamora",
+  "foto": "",
+  "anticipacion": 1,
+  "agotado": false,
+  "orden": 20
+}

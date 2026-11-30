@@ -1,11 +1,11 @@
 {
   "nombre": "Fresas con crema",
-  "descripcion": "Vaso individual",
+  "descripcion": "Vaso de 9 oz",
   "precio": 65,
   "categoria": "vaso",
   "sabor": "fresa",
   "foto": "",
   "anticipacion": 1,
   "agotado": false,
-  "orden": 150
+  "orden": 30
 }
